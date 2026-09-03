@@ -14,7 +14,7 @@ Jogo de fuga em corredor (endless/linear runner): a jogadora controla Coraline, 
 ## 3. Protótipo visual das cenas
 
 ### Menu Inicial
-*(inserir imagem aqui)*
+![imagem aura](1_20260902_215440_0000.png)
 
 ### Gameplay 1
 *(inserir imagem aqui)*
