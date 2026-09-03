@@ -5,28 +5,27 @@ Jogo de fuga em corredor (endless/linear runner): a jogadora controla Coraline, 
 
 **Contextualização da história:** entre a fase e as demais telas, exibimos 3 blocos de texto curto resumindo: (1) a descoberta da porta secreta, (2) a sedução do Outro Mundo, (3) a decisão de fugir. Fazemos isso par situar quem não viu o filme do contexto e permitir que se aproveite da experiência completa do jogo.
 
-## 2. Elementos de cena
-*(inserir aqui prints)*
-- **MenuInicial**: logo, botão "Jogar", botão "Sair", plano de fundo com silhueta da porta
-- **FaseCorredor**: HUD com contador de vidas (ícones de botão, referência ao filme), corredor em perspectiva, mão ao fundo
-- **Creditos**: fundo escuro, texto rolante, botão "Menu"
+## 2. Descrição das cenas
+- **Menu Inicial**: Logo do jogo sobre fundo azul com silhuetas do túnel. Botões no centro que levam à fase (Iniciar), às configurações ((Configurações) e aos créditos (Créditos).
+- **Fase**: HUD com contador de vidas (ícones de coração desenhado), corredor aparentemente infinito que muda de cor dependendo da fase e do progresso, indicador de progresso à esquerda.
+- **Creditos**: fundo escuro, caixa de texto com os nomes dos participantes e suas funções, botão "Menu" que retorna ao menu inicial.
 
 ## 3. Protótipo visual das cenas
 
 ### Menu Inicial
-![imagem aura](1_20260902_215440_0000.png)
+![MenuInicial](https://github.com/JoaoPitale/jogoCoraline/blob/main/1_20260902_215440_0000.png)
 
 ### Gameplay 1
-*(inserir imagem aqui)*
+![Fase1](https://github.com/JoaoPitale/jogoCoraline/blob/main/3_20260902_215440_0001.png)
 
 ### Gameplay 2
-*(inserir imagem aqui)*
-
-### Créditos
-*(inserir imagem aqui)*
+![Fase2](https://github.com/JoaoPitale/jogoCoraline/blob/main/4_20260902_215440_0002.png)
 
 ### Tela de pausa
-*(inserir imagem aqui)*
+![Pausa](https://github.com/JoaoPitale/jogoCoraline/blob/main/5_20260902_215440_0003.png)
+
+### Créditos
+![Créditos](https://github.com/JoaoPitale/jogoCoraline/blob/main/8_20260902_215440_0004.png)
 
 ## 4. Mecânica de vidas
 - A jogadora começa a fase com 3 vidas.
