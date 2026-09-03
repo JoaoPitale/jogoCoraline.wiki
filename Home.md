@@ -5,7 +5,7 @@ Jogo de fuga em corredor (endless/linear runner): a jogadora controla Coraline, 
 
 **Contextualização da história:** entre a fase e as demais telas, exibimos 3 blocos de texto curto resumindo: (1) a descoberta da porta secreta, (2) a sedução do Outro Mundo, (3) a decisão de fugir. Fazemos isso par situar quem não viu o filme do contexto e permitir que se aproveite da experiência completa do jogo.
 
-## 2. Esboços de cena
+## 2. Elementos de cena
 *(inserir aqui prints)*
 - **MenuInicial**: logo, botão "Jogar", botão "Sair", plano de fundo com silhueta da porta
 - **FaseCorredor**: HUD com contador de vidas (ícones de botão, referência ao filme), corredor em perspectiva, mão ao fundo
