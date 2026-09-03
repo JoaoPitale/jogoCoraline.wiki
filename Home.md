@@ -25,8 +25,7 @@ Jogo de fuga em corredor (endless/linear runner): a jogadora controla Coraline, 
 ![Pausa](https://github.com/JoaoPitale/jogoCoraline/blob/main/5_20260902_215440_0003.png)
 
 ### Créditos
-![Créditos](https://github.com/JoaoPitale/jogoCoraline/blob/main/8_20260902_215440_0004.png)
-
+![Créditos](https://github.com/JoaoPitale/jogoCoraline/blob/main/8_20260903_075038_0007.png)
 ## 4. Mecânica de vidas
 - A jogadora começa a fase com 3 vidas.
 - Ao colidir com um obstáculo, ela perde uma vida e ganha um breve momento de invencibilidade, para não perder várias vidas de uma vez na mesma colisão.
